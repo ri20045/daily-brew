@@ -1,0 +1,3 @@
+id: kb-012
+topic: offers
+text: Subscribe to a monthly cold brew 6-pack and save 12% on every delivery. You can pause, skip or cancel your subscription at any time from your account page.

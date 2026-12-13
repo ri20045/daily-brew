@@ -1,0 +1,3 @@
+id: kb-006
+topic: products
+text: Daily Brew sells three products: ready-to-drink cold brew (200 ml bottles, sold singly or as a 6-pack), roasted coffee beans (250 g and 500 g packs), and instant coffee (jar of 50 g).

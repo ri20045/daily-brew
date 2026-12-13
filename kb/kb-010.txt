@@ -1,0 +1,3 @@
+id: kb-010
+topic: storage
+text: Unopened cold brew bottles stay fresh for 90 days from the packing date if kept refrigerated at 2-6°C. Unopened instant coffee lasts 12 months. Always check the date printed on the pack.
