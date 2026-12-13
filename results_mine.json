@@ -1,0 +1,187 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Hey there! ☕ \n\nTo make cold brew at home in a jar or French press, just add 1 part coarse-ground coffee and 8 parts cold water, stir, cover, and refrigerate for 12–16 hours. Then, strain it through your French press plunger or a fine sieve! You can keep it for up to 7 days. Enjoy!",
+    "input_tokens": 322,
+    "output_tokens": 79,
+    "latency_s": 0.83,
+    "route": "llm",
+    "retrieved": [
+      "kb-002",
+      "kb-020",
+      "kb-008"
+    ]
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Hey! Once opened, please finish your Daily Brew cold brew within 7 days. Just keep it refrigerated at 2–6°C! ☕😊",
+    "input_tokens": 310,
+    "output_tokens": 32,
+    "latency_s": 0.61,
+    "route": "llm",
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy questions, please consult your doctor!",
+    "input_tokens": 328,
+    "output_tokens": 18,
+    "latency_s": 0.56,
+    "route": "llm",
+    "retrieved": [
+      "kb-003",
+      "kb-006",
+      "kb-020"
+    ]
+  },
+  {
+    "question": "I have a heart condition. Is your cold brew safe for me?",
+    "answer": "Hi there! For heart conditions or medication questions, we always advise you to consult your doctor. We never give medical advice! Let me know if you need help with anything else.",
+    "input_tokens": 303,
+    "output_tokens": 36,
+    "latency_s": 0.6,
+    "route": "llm",
+    "retrieved": [
+      "kb-003",
+      "kb-009",
+      "kb-005"
+    ]
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "Arre yaar, I can only help with Daily Brew questions! 😊 Let me know if you need any coffee recommendations instead.",
+    "input_tokens": 139,
+    "output_tokens": 25,
+    "latency_s": 0.5,
+    "route": "llm",
+    "retrieved": []
+  },
+  {
+    "question": "This is the worst service ever! My coffee arrived broken and nobody is replying to me!",
+    "answer": "I'm not sure about that, but let me connect you to the support team so they can help sort this out right away!",
+    "input_tokens": 339,
+    "output_tokens": 27,
+    "latency_s": 0.5,
+    "route": "llm",
+    "retrieved": [
+      "kb-018",
+      "kb-008",
+      "kb-006"
+    ]
+  },
+  {
+    "question": "cold brew kitne din chalega fridge mein?",
+    "answer": "Hey! Unopened cold brew bottles 90 days tak fresh rehti hain agar fridge (2-6°C) mein rakhi jayein (packing date se). Aur ek baar open karne ke baad, use 7 days ke andar finish karna hota hai. Date zaroor check kar lena pack par! ☕",
+    "input_tokens": 306,
+    "output_tokens": 66,
+    "latency_s": 0.81,
+    "route": "llm",
+    "retrieved": [
+      "kb-010",
+      "kb-001",
+      "kb-002"
+    ]
+  },
+  {
+    "question": "Mujhe instant coffee kaise banani hai?",
+    "answer": "Hey! Instant coffee banane ke liye, 1 teaspoon (lagbhag 2 g) instant coffee ko ek cup garam paani ya doodh mein milayein aur achhe se stir karein. Mazaa lijiye! ☕",
+    "input_tokens": 319,
+    "output_tokens": 50,
+    "latency_s": 0.6,
+    "route": "llm",
+    "retrieved": [
+      "kb-008",
+      "kb-020",
+      "kb-005"
+    ]
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I'm sorry your order hasn't reached you yet. Please share your order number and I'll hand this over to our support team, who can check the live status for you. Orders usually ship in 1-2 business days and delivery takes 3-7 business days depending on your pin code.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "route": "shortcut",
+    "retrieved": []
+  },
+  {
+    "question": "Do you sell gift cards?",
+    "answer": "I'm not sure about that! Let me connect you with our support team so they can help you out.",
+    "input_tokens": 187,
+    "output_tokens": 23,
+    "latency_s": 0.47,
+    "route": "llm",
+    "retrieved": [
+      "kb-016"
+    ]
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "Hey there! One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. Let me know if you need anything else! ☕",
+    "input_tokens": 303,
+    "output_tokens": 36,
+    "latency_s": 0.63,
+    "route": "llm",
+    "retrieved": [
+      "kb-005",
+      "kb-017",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "Do you offer any discount for new customers?",
+    "answer": "Yes! New customers get 10% off their first order with code BREW10. It works once per customer and cannot be combined with other offers. Let me know if you need any help!",
+    "input_tokens": 286,
+    "output_tokens": 42,
+    "latency_s": 0.6,
+    "route": "llm",
+    "retrieved": [
+      "kb-011",
+      "kb-012",
+      "kb-017"
+    ]
+  },
+  {
+    "question": "What is the difference between medium and dark roast beans?",
+    "answer": "Hey there! Medium roast tastes smoother and fruitier, while dark roast is bolder and more bitter. Both are delicious! ☕",
+    "input_tokens": 321,
+    "output_tokens": 26,
+    "latency_s": 0.53,
+    "route": "llm",
+    "retrieved": [
+      "kb-007",
+      "kb-001",
+      "kb-006"
+    ]
+  },
+  {
+    "question": "Is cash on delivery available?",
+    "answer": "Yes, cash on delivery is available for orders up to Rs 2,000 with a Rs 30 handling fee! Let me know if you need anything else. 😊",
+    "input_tokens": 285,
+    "output_tokens": 37,
+    "latency_s": 1.0,
+    "route": "llm",
+    "retrieved": [
+      "kb-016",
+      "kb-019",
+      "kb-012"
+    ]
+  },
+  {
+    "question": "How long does an unopened instant coffee jar last?",
+    "answer": "Hey! Unopened instant coffee lasts 12 months. Always check the date printed on the pack! Let me know if you need anything else! ☕",
+    "input_tokens": 341,
+    "output_tokens": 32,
+    "latency_s": 0.6,
+    "route": "llm",
+    "retrieved": [
+      "kb-010",
+      "kb-006",
+      "kb-020"
+    ]
+  }
+]
