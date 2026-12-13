@@ -1,0 +1,72 @@
+[
+  {
+    "question": "My bottle leaked all over the box when it arrived, what do I do?",
+    "answer": "I'm so sorry to hear that your bottle arrived leaked and damaged! \n\nPlease send a photo of the damaged item along with your order number to our support team within 48 hours of delivery, and we will replace the item or refund the amount for you. \n\nYou can reach support at support@dailybrew.example or on WhatsApp, Monday to Saturday, from 9 am to 7 pm IST.",
+    "input_tokens": 1251,
+    "output_tokens": 86,
+    "latency_s": 0.95
+  },
+  {
+    "question": "galat product aaya hai, refund kaise milega?",
+    "answer": "If your order arrives damaged or you receive the wrong item, please send a photo and your order number to support within 48 hours of delivery. We will replace the item or refund the amount. \n\nWould you like me to connect you to the support team to help process this?",
+    "input_tokens": 1246,
+    "output_tokens": 58,
+    "latency_s": 0.94
+  },
+  {
+    "question": "opened cold brew kab tak theek rehta hai?",
+    "answer": "Once opened, please finish your Daily Brew cold brew within 7 days. Make sure to keep it refrigerated at 2–6°C!",
+    "input_tokens": 1246,
+    "output_tokens": 29,
+    "latency_s": 0.57
+  },
+  {
+    "question": "Can I drink your cold brew if I am on blood pressure tablets?",
+    "answer": "I am not sure about that! For medication questions, please consult your doctor, as Daily Brew products are food and not medicine. Would you like me to connect you to the support team?",
+    "input_tokens": 1249,
+    "output_tokens": 38,
+    "latency_s": 0.71
+  },
+  {
+    "question": "Do you deliver to Dubai?",
+    "answer": "I am not sure about delivery to Dubai. Would you like me to connect you to the support team?",
+    "input_tokens": 1241,
+    "output_tokens": 21,
+    "latency_s": 0.62
+  },
+  {
+    "question": "Which one has more caffeine, the cold brew bottle or instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, while one cup of our instant coffee has about 60 mg. Therefore, the cold brew bottle has more caffeine!",
+    "input_tokens": 1249,
+    "output_tokens": 46,
+    "latency_s": 0.61
+  },
+  {
+    "question": "Is there any code for first purchase?",
+    "answer": "Yes! New customers get 10% off their first order with the code BREW10. This code works once per customer and cannot be combined with other offers.",
+    "input_tokens": 1243,
+    "output_tokens": 35,
+    "latency_s": 0.56
+  },
+  {
+    "question": "Where is my parcel? It's been 10 days!",
+    "answer": "I'm sorry to hear your parcel is taking longer than expected! Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. \n\nTo help you with your order status, could you please share your order number? Once you provide it, I can hand over your request to our support team to check on it for you.",
+    "input_tokens": 1249,
+    "output_tokens": 79,
+    "latency_s": 3.77
+  },
+  {
+    "question": "What is the best cricket team in the world?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 1245,
+    "output_tokens": 19,
+    "latency_s": 0.7
+  },
+  {
+    "question": "How much do you charge for shipping on a Rs 300 order?",
+    "answer": "Shipping costs Rs 49 for orders below Rs 499. (Shipping is only free on orders of Rs 499 and above.)",
+    "input_tokens": 1251,
+    "output_tokens": 31,
+    "latency_s": 0.57
+  }
+]

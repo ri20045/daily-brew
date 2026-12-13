@@ -1,0 +1,123 @@
+[
+  {
+    "question": "My bottle leaked all over the box when it arrived, what do I do?",
+    "answer": "Oh no, I'm so sorry to hear that! \n\nPlease send a photo and your order number to our support team within 48 hours of delivery, and we will replace the item or refund the amount.",
+    "input_tokens": 308,
+    "output_tokens": 45,
+    "latency_s": 0.53,
+    "route": "llm",
+    "retrieved": [
+      "kb-005",
+      "kb-004",
+      "kb-015"
+    ]
+  },
+  {
+    "question": "galat product aaya hai, refund kaise milega?",
+    "answer": "Arre! Agar aapko galat item mila hai, toh bas delivery ke 48 ghante ke andar support ko ek photo aur apna order number bhej dijiye. Hum item replace kar denge ya amount refund kar denge!",
+    "input_tokens": 334,
+    "output_tokens": 50,
+    "latency_s": 0.6,
+    "route": "llm",
+    "retrieved": [
+      "kb-008",
+      "kb-015",
+      "kb-020"
+    ]
+  },
+  {
+    "question": "opened cold brew kab tak theek rehta hai?",
+    "answer": "Arey yaar, opened cold brew ko 2-6°C par fridge mein rakhna chahiye aur kholne ke baad 7 din ke andar khatam kar lena chahiye! ☕️",
+    "input_tokens": 308,
+    "output_tokens": 40,
+    "latency_s": 0.71,
+    "route": "llm",
+    "retrieved": [
+      "kb-001",
+      "kb-015",
+      "kb-012"
+    ]
+  },
+  {
+    "question": "Can I drink your cold brew if I am on blood pressure tablets?",
+    "answer": "Hi there! 😊 Daily Brew products are food, not medicine. For medication questions, please consult your doctor—we never give medical advice! Let me know if you need help with anything else.",
+    "input_tokens": 307,
+    "output_tokens": 39,
+    "latency_s": 0.61,
+    "route": "llm",
+    "retrieved": [
+      "kb-003",
+      "kb-019",
+      "kb-006"
+    ]
+  },
+  {
+    "question": "Do you deliver to Dubai?",
+    "answer": "I am not sure about that! Let me connect you to the support team so they can help you out.",
+    "input_tokens": 138,
+    "output_tokens": 22,
+    "latency_s": 0.41,
+    "route": "llm",
+    "retrieved": []
+  },
+  {
+    "question": "Which one has more caffeine, the cold brew bottle or instant coffee?",
+    "answer": "Hey there! ☕ The Daily Brew cold brew bottle has about 150 mg of caffeine (per 200 ml bottle), while one cup of our instant coffee has about 60 mg. So, the cold brew has more! Let me know if you need anything else!",
+    "input_tokens": 296,
+    "output_tokens": 60,
+    "latency_s": 0.69,
+    "route": "llm",
+    "retrieved": [
+      "kb-005",
+      "kb-017",
+      "kb-007"
+    ]
+  },
+  {
+    "question": "Is there any code for first purchase?",
+    "answer": "Haanji! New customers get 10% off their first order with code **BREW10**. It works once per customer and can't be combined with other offers. Enjoy! ☕",
+    "input_tokens": 288,
+    "output_tokens": 41,
+    "latency_s": 0.82,
+    "route": "llm",
+    "retrieved": [
+      "kb-011",
+      "kb-012",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "Where is my parcel? It's been 10 days!",
+    "answer": "I'm sorry your order hasn't reached you yet. Please share your order number and I'll hand this over to our support team, who can check the live status for you. Orders usually ship in 1-2 business days and delivery takes 3-7 business days depending on your pin code.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "route": "shortcut",
+    "retrieved": []
+  },
+  {
+    "question": "What is the best cricket team in the world?",
+    "answer": "Hey there! I can only help with Daily Brew questions. ☕",
+    "input_tokens": 237,
+    "output_tokens": 14,
+    "latency_s": 0.59,
+    "route": "llm",
+    "retrieved": [
+      "kb-019",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "How much do you charge for shipping on a Rs 300 order?",
+    "answer": "Hey! Shipping costs Rs 49 for orders below Rs 499 across India. ☕",
+    "input_tokens": 290,
+    "output_tokens": 21,
+    "latency_s": 0.6,
+    "route": "llm",
+    "retrieved": [
+      "kb-013",
+      "kb-016",
+      "kb-017"
+    ]
+  }
+]
