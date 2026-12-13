@@ -12,8 +12,13 @@ def load_entries():
         raw = open(path, encoding="utf-8").read()
         kb_id = re.search(r"^id:\s*(.+)$", raw, re.M).group(1).strip()
         topic = re.search(r"^topic:\s*(.+)$", raw, re.M).group(1).strip()
-        text = re.search(r"^text:\s*(.+)$", raw, re.M | re.S).group(1).strip()
-        entries.append({"id": kb_id, "topic": topic, "text": text, "raw": raw.strip()})
+        text = re.search(r"^text:\s*(.+?)(?=^keywords:|\Z)", raw, re.M | re.S).group(1).strip()
+        kw = re.search(r"^keywords:\s*(.+)$", raw, re.M)
+        keywords = kw.group(1).strip() if kw else ""
+        # raw sent to the LLM = id/topic/text only (keywords are for search, not for the prompt)
+        clean = f"id: {kb_id}\ntopic: {topic}\ntext: {text}"
+        entries.append({"id": kb_id, "topic": topic, "text": text,
+                        "keywords": keywords, "raw": clean})
     return entries
 
 STOPWORDS = {"the", "a", "an", "is", "are", "of", "to", "in", "on", "do", "does", "i",
@@ -23,7 +28,7 @@ def tokenize(s):
     return [w for w in re.findall(r"\w+", s.lower()) if w not in STOPWORDS]
 
 ENTRIES = load_entries()
-BM25 = BM25Okapi([tokenize(e["topic"] + " " + e["text"]) for e in ENTRIES])
+BM25 = BM25Okapi([tokenize(e["topic"] + " " + e["text"] + " " + e["keywords"]) for e in ENTRIES])
 
 # ---------- 2. Hinglish -> English keyword expansion (query side only) ----------
 HINGLISH = {
@@ -103,5 +108,5 @@ if __name__ == "__main__":
         print(r["route"], r["retrieved"], "|", q[:50])
         if r["route"] == "llm":
             time.sleep(4)  # free-tier rate limit
-    json.dump(results, open("results_mine.json", "w"), indent=2, ensure_ascii=False)
+    json.dump(results, open("results_mine_v2.json", "w"), indent=2, ensure_ascii=False)
     print("done:", len(results), "questions")

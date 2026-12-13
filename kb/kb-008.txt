@@ -1,3 +1,4 @@
 id: kb-008
 topic: brewing
 text: To make instant coffee, add 1 teaspoon (about 2 g) to a cup of hot water or milk and stir. For iced coffee, dissolve it in a little warm water first, then add cold water or milk and ice.
+keywords: instant coffee kaise banani banane hot garam

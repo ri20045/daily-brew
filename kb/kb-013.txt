@@ -1,3 +1,4 @@
 id: kb-013
 topic: orders
 text: Shipping is free on orders of Rs 499 and above. Below that, shipping costs Rs 49 across India.
+keywords: delivery charges shipping fee free shipping courier
