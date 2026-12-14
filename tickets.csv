@@ -1,0 +1,37 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876574085,2026-12-10T09:06:33,phone,"I never got my coffee, refund please",closed
+T504,9876536048,2026-12-08T23:44:48,email,"I never got my coffee, refund please",closed
+T505,9876515194,2026-12-11T17:39:08,email,where is my order??,closed
+T506,9876591891,2026-12-09T18:09:22,whatsapp,wrong item received,open
+T507,9876586662,2026-12-12T23:58:09,phone,tracking not updating,open
+T508,9876530775,2026-12-13T19:41:35,email,package shows delivered but I don't have it,open
+T509,9876517477,2026-12-14T01:05:22,email,wrong item received,open
+T510,9876566698,2026-12-11T21:24:42,whatsapp,"I never got my coffee, refund please",closed
+T511,9876546955,2026-12-08T18:43:30,email,tracking not updating,open
+T512,9876539321,2026-12-13T22:36:06,email,"I never got my coffee, refund please",open
+T513,9876592801,2026-12-14T15:06:33,whatsapp,wrong item received,open
+T514,9876505383,2026-12-11T14:03:23,email,tracking not updating,closed
+T515,9876570282,2026-12-12T04:17:51,phone,where is my order??,open
+T516,9876507861,2026-12-14T01:48:16,instagram,wrong item received,open
+T517,9876539893,2026-12-12T19:35:43,whatsapp,where is my order??,open
+T518,9876561261,2026-12-10T18:33:01,instagram,please cancel my order,open
+T519,9876544942,2026-12-09T06:49:51,email,package shows delivered but I don't have it,open
+T520,9876589192,2026-12-11T18:54:26,whatsapp,order not received yet,open
+T521,9876514168,2026-12-14T15:41:06,email,kab aayega mera order?,open
+T522,9876536517,2026-12-10T06:54:23,instagram,tracking not updating,open
+T523,9876517342,2026-12-13T01:54:58,whatsapp,order not received yet,open
+T524,9876547453,2026-12-10T22:59:45,whatsapp,tracking not updating,open
+T525,9876583810,2026-12-10T12:10:53,whatsapp,kab aayega mera order?,closed
+T526,9876533586,2026-12-10T09:12:07,email,"I never got my coffee, refund please",closed
+T527,9876597978,2026-12-13T23:14:40,instagram,kab aayega mera order?,open
+T528,9876514168,2026-12-12T12:56:48,whatsapp,wrong item received,open
+T529,9876549131,2026-12-11T20:07:34,whatsapp,"I never got my coffee, refund please",open
+T530,9876516544,2026-12-13T02:10:30,instagram,where is my order??,closed
+T531,9876573584,2026-12-12T08:27:23,email,wrong item received,open
+T532,9876573584,2026-12-13T06:00:38,whatsapp,"I never got my coffee, refund please",open
+T533,9876511359,2026-12-13T10:08:05,phone,wrong item received,open
+T534,9876511359,2026-12-13T12:47:28,instagram,tracking not updating,open
+T535,9876552350,2026-12-14T04:23:59,email,tracking not updating,open
+T536,9876552350,2026-12-12T23:01:13,whatsapp,please cancel my order,open
