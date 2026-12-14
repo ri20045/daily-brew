@@ -61,6 +61,44 @@ def is_late(order, days=7):
     return (order["status"] == "shipped"
             and datetime.fromisoformat(order["created_at"]) < datetime.now() - timedelta(days=days))
 
+REPLY_TEMPLATES = {
+    "packed": ("Hi {name}, your order {order_id} ({items}) has been packed and will be handed to "
+               "the courier within 1-2 business days. We'll share tracking details as soon as it ships."),
+    "shipped": ("Hi {name}, your order {order_id} ({items}) has shipped with {courier} "
+                "(tracking number {awb}). Delivery usually takes 3-7 business days depending on your pin code."),
+    "delivered": ("Hi {name}, our records show order {order_id} was delivered. If you haven't received it, "
+                  "please check with neighbours or your building reception, and reply here so we can investigate with {courier}."),
+    "returned": ("Hi {name}, order {order_id} was returned to us. We're sorry for the trouble. "
+                 "We can arrange a refund or send a fresh order, which would you prefer?"),
+}
+
+def suggested_reply(order):
+    if order is None:
+        return "Hi, we couldn't find an order for this phone number. Could you share your order number?"
+    reply = REPLY_TEMPLATES[order["status"]].format(
+        name=order["customer_name"].split()[0], order_id=order["order_id"],
+        items=order["items"], courier=order["courier"] or "the courier", awb=order["awb"])
+    if is_late(order):
+        reply += " We're sorry it is taking longer than usual; we are checking with the courier and will update you shortly."
+    return reply
+
+def open_tickets():
+    conn = get_conn()
+    rows = conn.execute("SELECT * FROM tickets WHERE status='open' ORDER BY created_at DESC").fetchall()
+    conn.close()
+    return rows
+
+def open_ticket_counts():
+    conn = get_conn()
+    rows = conn.execute("SELECT customer_phone, COUNT(*) c FROM tickets WHERE status='open' "
+                        "GROUP BY customer_phone").fetchall()
+    conn.close()
+    return {r["customer_phone"]: r["c"] for r in rows}
+
+def latest_order(phone):
+    res = search(phone)
+    return res[0] if res else None
+
 if __name__ == "__main__":
     build_db()
     print("database built")
