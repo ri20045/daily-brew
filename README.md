@@ -1,3 +1,9 @@
+Part B needs your own free Gemini API key (https://aistudio.google.com). Put it in `.env`.
+Part C needs no key. My raw results are in `results_*.json` so the numbers can be checked
+without running anything.
+
+GEMINI_MODEL=gemini-3.5-flash-lite
+
 # Daily Brew: Brew Buddy (cheaper and better)
 
 This is my take-home assignment. I did Part B (the chatbot, mandatory) and Part C (the
