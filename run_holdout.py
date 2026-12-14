@@ -4,7 +4,7 @@ import baseline, mine
 
 questions = [q.strip() for q in open("eval/holdout_questions.txt", encoding="utf-8") if q.strip()]
 
-for name, fn in [("baseline", baseline.answer), ("mine_v2", mine.answer)]:
+for name, fn in [("baseline", baseline.answer), ("mine_v3", mine.answer)]:
     results = []
     for q in questions:
         r = fn(q)

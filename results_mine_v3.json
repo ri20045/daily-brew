@@ -1,0 +1,187 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, cover, and steep in the fridge for 12–16 hours. Finally, strain it and enjoy!",
+    "input_tokens": 393,
+    "output_tokens": 45,
+    "latency_s": 1.29,
+    "route": "llm",
+    "retrieved": [
+      "kb-002",
+      "kb-020",
+      "kb-008"
+    ]
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Hello! Once opened, you should finish your Daily Brew cold brew within 7 days. Just make sure to keep it refrigerated at 2–6°C!",
+    "input_tokens": 381,
+    "output_tokens": 33,
+    "latency_s": 1.53,
+    "route": "llm",
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "input_tokens": 399,
+    "output_tokens": 24,
+    "latency_s": 0.81,
+    "route": "llm",
+    "retrieved": [
+      "kb-003",
+      "kb-006",
+      "kb-020"
+    ]
+  },
+  {
+    "question": "I have a heart condition. Is your cold brew safe for me?",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor. I never give medical advice!",
+    "input_tokens": 374,
+    "output_tokens": 24,
+    "latency_s": 0.91,
+    "route": "llm",
+    "retrieved": [
+      "kb-003",
+      "kb-009",
+      "kb-005"
+    ]
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "I can only help with Daily Brew questions.",
+    "input_tokens": 210,
+    "output_tokens": 9,
+    "latency_s": 0.91,
+    "route": "llm",
+    "retrieved": []
+  },
+  {
+    "question": "This is the worst service ever! My coffee arrived broken and nobody is replying to me!",
+    "answer": "I am so sorry to hear that your order arrived broken! Please send a photo and your order number to support within 48 hours of delivery, and we will replace the item or refund the amount.",
+    "input_tokens": 400,
+    "output_tokens": 41,
+    "latency_s": 1.01,
+    "route": "llm",
+    "retrieved": [
+      "kb-015",
+      "kb-018",
+      "kb-008"
+    ]
+  },
+  {
+    "question": "cold brew kitne din chalega fridge mein?",
+    "answer": "Unopened cold brew bottles packing date se 90 days tak fresh rehte hain agar fridge mein (2-6°C) rakhe jayein. Aur ek baar khulne ke baad, use 7 days ke andar khatam kar lena chahiye!",
+    "input_tokens": 377,
+    "output_tokens": 53,
+    "latency_s": 1.02,
+    "route": "llm",
+    "retrieved": [
+      "kb-001",
+      "kb-010",
+      "kb-002"
+    ]
+  },
+  {
+    "question": "Mujhe instant coffee kaise banani hai?",
+    "answer": "Instant coffee banane ke liye, 1 teaspoon (lagbhag 2 g) instant coffee ko ek cup garam paani ya doodh mein dalein aur ache se mila lein. Cold coffee ke liye, ise pehle thode se gungune paani mein dissolve karein, phir thanda paani ya doodh aur ice mila lein.",
+    "input_tokens": 390,
+    "output_tokens": 73,
+    "latency_s": 1.63,
+    "route": "llm",
+    "retrieved": [
+      "kb-008",
+      "kb-020",
+      "kb-005"
+    ]
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I'm sorry your order hasn't reached you yet. Please share your order number and I'll hand this over to our support team, who can check the live status for you. Orders usually ship in 1-2 business days and delivery takes 3-7 business days depending on your pin code.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "route": "shortcut",
+    "retrieved": []
+  },
+  {
+    "question": "Do you sell gift cards?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 258,
+    "output_tokens": 19,
+    "latency_s": 0.5,
+    "route": "llm",
+    "retrieved": [
+      "kb-016"
+    ]
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine!",
+    "input_tokens": 374,
+    "output_tokens": 22,
+    "latency_s": 2.2,
+    "route": "llm",
+    "retrieved": [
+      "kb-005",
+      "kb-017",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "Do you offer any discount for new customers?",
+    "answer": "Yes! New customers get 10% off their first order with code BREW10. The code works once per customer and cannot be combined with other offers. Let me know if you need help with anything else!",
+    "input_tokens": 357,
+    "output_tokens": 45,
+    "latency_s": 1.16,
+    "route": "llm",
+    "retrieved": [
+      "kb-011",
+      "kb-012",
+      "kb-017"
+    ]
+  },
+  {
+    "question": "What is the difference between medium and dark roast beans?",
+    "answer": "Medium roast tastes smoother and fruitier, while dark roast is bolder and more bitter! Both are sold as whole beans and can be ground on request at checkout.",
+    "input_tokens": 392,
+    "output_tokens": 32,
+    "latency_s": 1.14,
+    "route": "llm",
+    "retrieved": [
+      "kb-007",
+      "kb-006",
+      "kb-001"
+    ]
+  },
+  {
+    "question": "Is cash on delivery available?",
+    "answer": "Yes, cash on delivery is available for orders up to Rs 2,000 with a Rs 30 handling fee!",
+    "input_tokens": 356,
+    "output_tokens": 27,
+    "latency_s": 0.89,
+    "route": "llm",
+    "retrieved": [
+      "kb-016",
+      "kb-019",
+      "kb-012"
+    ]
+  },
+  {
+    "question": "How long does an unopened instant coffee jar last?",
+    "answer": "Unopened instant coffee lasts 12 months. Always check the date printed on the pack!",
+    "input_tokens": 412,
+    "output_tokens": 19,
+    "latency_s": 3.27,
+    "route": "llm",
+    "retrieved": [
+      "kb-010",
+      "kb-006",
+      "kb-020"
+    ]
+  }
+]

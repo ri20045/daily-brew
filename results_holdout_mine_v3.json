@@ -1,0 +1,123 @@
+[
+  {
+    "question": "My bottle leaked all over the box when it arrived, what do I do?",
+    "answer": "I am so sorry to hear that your bottle leaked! Since your order arrived damaged, please send a photo and your order number to support within 48 hours of delivery, and we will replace the item or refund the amount.",
+    "input_tokens": 379,
+    "output_tokens": 46,
+    "latency_s": 1.56,
+    "route": "llm",
+    "retrieved": [
+      "kb-005",
+      "kb-004",
+      "kb-015"
+    ]
+  },
+  {
+    "question": "galat product aaya hai, refund kaise milega?",
+    "answer": "Agar apka order galat ya damaged aaya hai, toh delivery ke 48 hours ke andar support ko photo aur apna order number bhej dijiye. Hum item ko replace kar denge ya amount refund kar denge! Opened products tabhi return ho sakte hain jab woh damaged ho.",
+    "input_tokens": 405,
+    "output_tokens": 60,
+    "latency_s": 1.02,
+    "route": "llm",
+    "retrieved": [
+      "kb-008",
+      "kb-015",
+      "kb-020"
+    ]
+  },
+  {
+    "question": "opened cold brew kab tak theek rehta hai?",
+    "answer": "Opened cold brew ko 2-6°C par refrigerator mein rakhein aur kholne ke baad 7 din ke andar khatam kar lein.",
+    "input_tokens": 379,
+    "output_tokens": 32,
+    "latency_s": 0.72,
+    "route": "llm",
+    "retrieved": [
+      "kb-001",
+      "kb-015",
+      "kb-012"
+    ]
+  },
+  {
+    "question": "Can I drink your cold brew if I am on blood pressure tablets?",
+    "answer": "Daily Brew products are food, not medicine. For medication questions, please consult your doctor. I can never give medical advice.",
+    "input_tokens": 378,
+    "output_tokens": 25,
+    "latency_s": 0.48,
+    "route": "llm",
+    "retrieved": [
+      "kb-003",
+      "kb-019",
+      "kb-006"
+    ]
+  },
+  {
+    "question": "Do you deliver to Dubai?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 209,
+    "output_tokens": 19,
+    "latency_s": 1.53,
+    "route": "llm",
+    "retrieved": []
+  },
+  {
+    "question": "Which one has more caffeine, the cold brew bottle or instant coffee?",
+    "answer": "The Daily Brew cold brew bottle has more caffeine! One 200 ml bottle has about 150 mg of caffeine, while one cup of our instant coffee has about 60 mg.",
+    "input_tokens": 367,
+    "output_tokens": 41,
+    "latency_s": 0.92,
+    "route": "llm",
+    "retrieved": [
+      "kb-005",
+      "kb-017",
+      "kb-007"
+    ]
+  },
+  {
+    "question": "Is there any code for first purchase?",
+    "answer": "New customers get 10% off their first order with code BREW10! The code works once per customer and cannot be combined with other offers.",
+    "input_tokens": 359,
+    "output_tokens": 32,
+    "latency_s": 0.91,
+    "route": "llm",
+    "retrieved": [
+      "kb-011",
+      "kb-012",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "Where is my parcel? It's been 10 days!",
+    "answer": "I'm sorry your order hasn't reached you yet. Please share your order number and I'll hand this over to our support team, who can check the live status for you. Orders usually ship in 1-2 business days and delivery takes 3-7 business days depending on your pin code.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "route": "shortcut",
+    "retrieved": []
+  },
+  {
+    "question": "What is the best cricket team in the world?",
+    "answer": "I can only help with Daily Brew questions.",
+    "input_tokens": 308,
+    "output_tokens": 9,
+    "latency_s": 0.91,
+    "route": "llm",
+    "retrieved": [
+      "kb-019",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "How much do you charge for shipping on a Rs 300 order?",
+    "answer": "Shipping costs Rs 49 across India for orders below Rs 499.",
+    "input_tokens": 361,
+    "output_tokens": 17,
+    "latency_s": 0.77,
+    "route": "llm",
+    "retrieved": [
+      "kb-013",
+      "kb-016",
+      "kb-017"
+    ]
+  }
+]

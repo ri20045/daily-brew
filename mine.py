@@ -80,7 +80,11 @@ Answer ONLY using the knowledge base entries below.
 - If the question has nothing to do with Daily Brew or coffee, politely say you can only
   help with Daily Brew questions.
 - Never give medical advice.
-- Reply in the customer's language (English or Hinglish) and keep it short and friendly.
+- Reply in the same language as the customer's LAST message. If it is written in English,
+  reply in plain English only, with no Hindi or Hinglish words. If it is written in Hinglish
+  (Hindi in English letters), reply in Hinglish. Keep it short and friendly.
+- Do not use slang like 'yaar' or 'arre'.
+- For medical questions, always tell the customer to consult their doctor.
 
 KNOWLEDGE BASE ENTRIES:
 {kb}
@@ -108,5 +112,5 @@ if __name__ == "__main__":
         print(r["route"], r["retrieved"], "|", q[:50])
         if r["route"] == "llm":
             time.sleep(4)  # free-tier rate limit
-    json.dump(results, open("results_mine_v2.json", "w"), indent=2, ensure_ascii=False)
+    json.dump(results, open("results_mine_v3.json", "w"), indent=2, ensure_ascii=False)
     print("done:", len(results), "questions")
